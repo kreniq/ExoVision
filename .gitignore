@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw datasets
+data/raw/*.csv
+
+# Trained models
+models/*.pkl
+models/*.joblib
+
+# VS Code
+.vscode/
